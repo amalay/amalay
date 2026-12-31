@@ -11,9 +11,9 @@ With 20+ years of hands-on and executive experience—including Microsoft R&D, D
 
 
 
-• Security-First Cloud Cost Optimization: Cut monthly cloud spend by 67%—from $8,600 to $2,800/month ($69,600 saved annually)—by right-sizing compute, optimizing licensing, and enforcing automated FinOps governance without compromising security.
+• <b>Security-First Cloud Cost Optimization:</b> Cut monthly cloud spend by 67%—from $8,600 to $2,800/month ($69,600 saved annually)—by right-sizing compute, optimizing licensing, and enforcing automated FinOps governance without compromising security.
 
-• Vulnerability Reduction & DevSecOps Maturity: Slashed vulnerabilities by 80% by maturing engineering processes with end-to-end DevSecOps—embedding CI/CD, IaC, Policy-as-Code (PaC), Access-Control-as-Code (ACaC), SAST, DAST, SCA, IAST, RASP, NIST SSDF, and CIS Benchmarks into delivery pipelines.
+• <b>Vulnerability Reduction & DevSecOps Maturity:</b> Slashed vulnerabilities by 80% by maturing engineering processes with end-to-end DevSecOps—embedding CI/CD, IaC, Policy-as-Code (PaC), Access-Control-as-Code (ACaC), SAST, DAST, SCA, IAST, RASP, NIST SSDF, and CIS Benchmarks into delivery pipelines.
 
 • 0-to-1 Product Execution & Revenue Growth: Architected and built commercial recurring-revenue SaaS products from scratch, onboarding 10–15 enterprise customers back-to-back within the first year of launch.
 
